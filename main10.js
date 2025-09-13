@@ -69,3 +69,15 @@ const user = {
     },
 }
 alert(user.login(prompt("Введіть свій e-mail"), prompt("Введіть свій пароль")) ? "Вхід виконано" : "Помилка: не правильний e-mail чи паррль");
+
+const movie = {
+    title: "Inside Out 2",
+    director: "Kelsey Mann",
+    year: 2024,
+    raiting: 9.2,
+    isFilmNice: function() {
+        return this.raiting > 8;
+    }
+}
+console.log(movie);
+console.log(movie.isFilmNice());
